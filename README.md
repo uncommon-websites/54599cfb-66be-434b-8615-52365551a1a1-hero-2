@@ -1,0 +1,2 @@
+# 54599cfb-66be-434b-8615-52365551a1a1-hero-2
+Hero section variant 2 for 54599cfb-66be-434b-8615-52365551a1a1
